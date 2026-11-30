@@ -1,0 +1,16 @@
+{
+  "name": "Dream3D",
+  "short_name": "Dream3D",
+  "description": "Explorador 3D de Dreamcore y Weirdcore por Dylan Montoya",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#ff77e9",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
